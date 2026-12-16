@@ -1,1 +1,30 @@
-/* Hallway styles — we start this on Day 2 */
+:root {
+    --bg: #fafafa; 
+    --card-bg: #ffffff;
+    --text: #201e1e;
+    --muted: #8796a5;
+    --border: #e6e6e6;
+    --accent: #f3faff;
+    --schoool1: #f3faff;
+    --school2: #f3faff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, 'Segoe UI', Roboto, Arial, Helvetica, Arial, sans-serif, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+    /* Hallway styles — we start this on Day 2 */
