@@ -45,3 +45,45 @@
  ];
 
  let posts = starterPosts;
+
+const feed=document.getElementById("#feed");
+
+function createPostHTML(post) {
+    let heart = "💖";
+    let likedClass = "";
+    if (post.liked) {
+        heart = "❤️";
+        likedClass = "liked";
+    }
+
+    return `
+    <article class="post"> data-id="${post.id}">
+    <div class="post-header">
+    <div class="avatar">${post.username.charAt[0].toUpperCase()}</div>\
+    <div>
+    <p class="username">${post.username}</p>
+    <p class="location">${post.location}</p>
+    </div>
+    </div>
+    <div class="img-wrap">
+    <img class="post-img" src="${post.image}" alt="${post.caption}">
+    <div class="big-heart">💗</div>
+    </div>
+    <div class="post-actions">
+    <button class="like-button ${likedClass}">${heart}</button>
+    <button class="icon-btn"> </button>
+    <button class="icon-btn">🔗</button>
+    </div>
+    <p class="likes"><span class="like-count">${post.likes}</span> likes</p>
+    <p class="caption"><strong>${post.username}</strong> ${post.caption}</p>
+    <p class="time">${post.time}</p>
+    </article>
+    `;
+}
+
+function renderFeed() {
+    feed.innerHTML = "";
+    posts.forEach(function(post) {
+        feed.innerHTML += createPostHTML(post);
+    });
+}
