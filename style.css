@@ -183,7 +183,7 @@ button:hover {
 
 .like-btn.liked {
     color: var(--accent);
-    animation: pop 0.3s ease;
+    animation: pop 1s ease;
 }
 
 @keyframes pop {
@@ -191,7 +191,7 @@ button:hover {
         transform: scale(1);
     }
     50% {
-        transform: scale(1.4);
+        transform: scale(1.8);
     }
     100% {
         transform: scale(1);
