@@ -197,3 +197,40 @@ button:hover {
         transform: scale(1);
     }
 }
+
+.img-wrapper {
+    position: relative;
+    user-select: none;
+}
+
+.big-heart {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);;
+    font-size: 90px;
+    color: white;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+}
+
+.big-heart.show {
+    animation: pop 1s ease;
+}
+
+@keyframes big-pop {
+    0% {
+        transform: translate(-50%, -50%) scale(0);
+    }
+    30% {
+        transform: translate(-50%, -50%) scale(1.5);
+    }
+    70% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1.5);
+        opacity: 0;
+    }
+}

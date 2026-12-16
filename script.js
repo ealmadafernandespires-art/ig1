@@ -46,7 +46,7 @@
 
  let posts = starterPosts;
 
-const feed=document.getElementById("#feed");
+const feed=document.getElementById("feed");
 
 function createPostHTML(post) {
     let heart = "💖";
@@ -57,7 +57,7 @@ function createPostHTML(post) {
     }
 
     return `
-    <article class="post"> data-id="${post.id}">
+    <article class="post" data-id="${post.id}">
     <div class="post-header">
     <div class="avatar">${post.username.charAt[0].toUpperCase()}</div>\
     <div>
