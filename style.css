@@ -99,3 +99,66 @@ button {
     font-size: 28px;
 }
 
+.post {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--school1);
+    color:white;
+    font-size: bold;
+}
+
+.username {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.location {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.post-image {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    display: block;
+}
+
+.post-actions {
+    display: flex;
+    gap: 14px;
+    padding: 8px 16px 4px;
+}
+
+.likes
+.caption
+.time {
+    padding: 2px 16px;
+    font-size: 14px;
+}
+
+.likes {
+    font-weight: 600;
+}
+
+.time {
+    font-size: 12px;
+    color: var(--muted);
+    text-transform: uppercase;
+}
