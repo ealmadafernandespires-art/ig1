@@ -12,11 +12,11 @@ likeButtons.forEach(function(button) {
 
 if (button.classList.contains("liked")) {
   button.classList.remove("liked");
-  button.textContent = "💛";
+  button.textContent = "✨";
   count = count - 1;
 } else {
   button.classList.add("liked");
-  button.textContent = "❤";
+  button.textContent = "🎊";
   count = count + 1;
 }
 
