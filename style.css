@@ -38,4 +38,28 @@ button {
     padding-bottom: 70px;
 
 }
-    /* Hallway styles — we start this on Day 2 */
+   
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    padding: 10px 16px;
+    position: sticky;
+    top: 0;
+    background: var(--card);
+    z-index: 10;
+
+}
+
+.logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 30px;
+    font-weight: 400;
+    color: var(--school);
+}
+
+.top-icons {
+    display: flex;
+    gap: 12px;
+}
