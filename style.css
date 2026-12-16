@@ -162,3 +162,17 @@ button {
     color: var(--muted);
     text-transform: uppercase;
 }
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 470px;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    background: var(--card);
+    border-top: 1px solid var(--border);
+}
