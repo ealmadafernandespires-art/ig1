@@ -1,6 +1,6 @@
 :root {
     --bg: #fafafa; 
-    --card-bg: #ffffff;
+    --card: #ffffff;
     --text: #201e1e;
     --muted: #8796a5;
     --border: #e6e6e6;
@@ -26,5 +26,16 @@ button {
     border: none;
     font-size: 24px;
     cursor: pointer;
+}
+
+.app {
+    max-width: 470px;
+    min-height:100vh;
+    margin: 0 auto;
+    background: var(--card);
+    border-left: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    padding-bottom: 70px;
+
 }
     /* Hallway styles — we start this on Day 2 */
