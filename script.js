@@ -117,4 +117,24 @@ feed.addEventListener("click", function(event) {
     toggleLike(likeBtn.closest(".post"));
 });
 
+feed.addEventListener("dblclick", function(event) {
+    if (event.target.classList.contains("post-img")) {
+        const postEl = event.target.closest(".post");
+        const button = postEl.querySelector(".like-button");
+    }
+
+    if (!button.classList.contains("liked")) {
+        toggleLike(postEl);
+}
+
+const bigHeart = postEl.querySelector(".big-heart");
+bigHeart.classList.add("show");
+setTimeout(function() {
+    bigHeart.classList.remove("show");
+}, 800);
+}
+
+});
+
+
 renderFeed();
