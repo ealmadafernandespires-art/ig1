@@ -37,14 +37,27 @@
         username: "cafeteria",
         location: "Cafeteria",
         image: "images/cafeteria.jpg",
-        caption: "Check out the moost recent changes in our cafeteria! #food #campus🍕🍽",
+        caption: "Check out the most recent changes in our cafeteria! #food #campus🍕🍽",
         likes: 67,
         liked: false,
         time: " 4 days ago"
     }
  ];
 
- let posts = starterPosts;
+ MY_USERNAME = "Your_name";
+
+ function savePosts() {
+    localStorage.setItem("hallway-posts", JSON.stringify(posts));
+ }
+
+ function loadPosts() {
+    const saved = localStorage.getItem("hallway-posts");
+    if (saved) {
+        posts = JSON.parse(saved);
+    } return starterPosts;
+ }
+
+ let posts = loadPosts();
 
 const feed=document.getElementById("feed");
 
