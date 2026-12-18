@@ -14,7 +14,7 @@
         id: 2,
         username: "Student_council",
         location: "Main Hall",
-        image: "images/student_council.jpg",
+        image: "images/pep-rally.jpg",
         caption: "Great event today! #studentlife #community",
         likes: 15,
         liked: false,
@@ -132,8 +132,6 @@ function toggleLike(postEl) {
     }
     postEl.querySelector(".like-count").textContent = post.likes;
     savePosts();
-
-    savePosts();
 }
 
 feed.addEventListener("click", function(event) {
@@ -163,7 +161,7 @@ const newPostbox = document.querySelector("#new-post");
 const form = document.querySelector("#post-form");
 const imageChoice = document.querySelector("#image-choice");
 const preview = document.querySelector("#preview");
-const captionInput = document.querySelector("#caption-input");
+const captionInput = document.querySelector("#caption");
 const cancelBtn = document.querySelector("#cancel-btn");
 
 addBtn.addEventListener("click", function() {
@@ -198,7 +196,7 @@ form.addEventListener("submit", function(event) {
 
     newPostbox.classList.add("hidden");
     form.reset();
-    preview.src = "";
+    preview.src = imageChoice.value;
 });
 
 renderFeed();
