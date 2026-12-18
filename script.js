@@ -132,6 +132,8 @@ function toggleLike(postEl) {
     }
     postEl.querySelector(".like-count").textContent = post.likes;
     savePosts();
+
+    savePosts();
 }
 
 feed.addEventListener("click", function(event) {
