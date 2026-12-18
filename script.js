@@ -147,7 +147,7 @@ setTimeout(function() {
 }, 800);
 }
 
-});
+);
 
 
 renderFeed();
