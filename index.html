@@ -43,6 +43,33 @@
       <p>This is a simple web application that demonstrates the use of HTML, CSS, and JavaScript.</p>
     </div>
     <main id="feed" class="feed"></main>
+
+    <section id="new-post" class="new-post hidden">
+      <form id="post-form" class="post-form">
+        <h2>New Post</h2>
+
+        <label for ="image-choice">Photo</label>
+        <select id="image-choice" name="image-choice">
+          <option value="Images/pep-rally.jpg">Pep Rally</option>
+          <option value="Images/art.jpg">Art Show</option>
+          <option value="Images/orchestra.jpg">Music department</option>
+          <option value="Images/soccer.jpg">Soccer</option>
+          <option value="Images/cafeteria.jpg">Cafeteria</option>
+          <option value="Images/library.jpg">Library</option>
+          <option value="Images/robotics.jpg">Robotics</option>
+
+        </select>
+        <img id="image-preview" class="preview" src="Images/pep-rally.jpg" alt="Photo Preview">
+
+        <label for="caption">Caption</label>
+        <textarea id="caption" name="caption" rows="3" placeholder="Write a caption..." required></textarea>
+
+        <div class="form-buttons">
+          <button type="button" id="cancel-btn" class="btn btn-light">Cancel</button>
+          <button type="submit" class="btn">Share</button>
+        </div>
+      </form>
+    </section>
   </div>
 
   <nav class="bottom-nav">
