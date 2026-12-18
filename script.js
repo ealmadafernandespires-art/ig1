@@ -158,4 +158,24 @@ feed.addEventListener("dblclick", function(event) {
     }, 800);
 });
 
+const addBtn = document.querySelector("#add-btn");
+const newPostbox = document.querySelector("#new-post");
+const form = document.querySelector("#post-form");
+const imageChoice = document.querySelector("#image-choice");
+const preview = document.querySelector("#preview");
+const captionInput = document.querySelector("#caption-input");
+const cancelBtn = document.querySelector("#cancel-btn");
+
+addBtn.addEventListener("click", function() {
+    newPostbox.classList.remove("hidden");
+});
+
+cancelBtn.addEventListener("click", function() {
+    newPostbox.classList.add("hidden");
+});
+
+imageChoice.addEventListener("change", function() {
+    preview.src = imageChoice.value;
+});
+
 renderFeed();
